@@ -1,16 +1,22 @@
-# app_meal
+# Restaurant Meals App (UI)
 
-A new Flutter project.
+This project is a modern **restaurant meals browsing mobile application UI** built with **Flutter**.  
+The app is designed to display different meals from a restaurant menu with a clean and attractive user interface.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Browse restaurant meals
+- View meal details
+- Modern and responsive UI
+- Simple and user-friendly design
+- Built using Flutter
 
-A few resources to get you started if this is your first Flutter project:
+## Purpose
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+This project focuses on building a **beautiful user interface for a restaurant meal browsing application** to demonstrate mobile UI design using Flutter.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design
